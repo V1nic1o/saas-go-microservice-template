@@ -1,0 +1,38 @@
+# ----------------------------------------------------
+# 1. SECRETOS Y VARIABLES DE ENTORNO (CRÍTICO)
+# ----------------------------------------------------
+# NUNCA subir el archivo de variables con contraseñas
+.env 
+.env.local
+
+# ----------------------------------------------------
+# 2. BINARIOS Y EJECUTABLES DE GO
+# ----------------------------------------------------
+# Binario de la aplicación (el resultado de la compilación)
+/auth_service
+/binario
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Carpetas de caché y build de Go
+/vendor/
+/pkg/
+# Cache de pruebas
+/test/
+
+# ----------------------------------------------------
+# 3. ARCHIVOS DE ENTORNO Y HERRAMIENTAS
+# ----------------------------------------------------
+# IDEs y Editores (VS Code, Goland, etc.)
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ----------------------------------------------------
+# 4. CONFIGURACIÓN LOCAL DE DOCKER Y COMPILACIÓN
+# ----------------------------------------------------
+# Logs generados por Docker
+*.log
